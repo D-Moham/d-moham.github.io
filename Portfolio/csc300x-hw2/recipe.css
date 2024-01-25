@@ -18,6 +18,8 @@ h2{
 body{
     font-family: Georgia, 'Times New Roman', Times, serif;
     background-color: white;
+    color:#404040;
+    background-image: url(silverware.jpg);
 }
 a{
     color: #a4a400;
