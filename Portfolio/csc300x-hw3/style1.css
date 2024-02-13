@@ -26,3 +26,23 @@ header {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     height: auto;
 }
+
+#introduction {
+    text-align: center;
+    text-decoration: underline;
+    width: auto;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: whitesmoke;
+    border-style: solid;
+    border-radius: 1cap;
+    border-color: rgba(251, 170, 23);
+}
+
+#food{
+    height: 150px;
+    width: auto;
+    border: 10px;
+    border-color: antiquewhite;
+    border-style: solid;
+
+}
