@@ -7,7 +7,7 @@ header {
 }
 
 html {
-    background-color: grey;
+    background-color: rgba(13, 23, 52);
 }
 
 nav {
@@ -31,4 +31,14 @@ nav {
     text-align: center;
     text-decoration: underline;
     width: auto;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: whitesmoke;
+    border-style: solid;
+    border-radius: 1cap;
+    border-color: rgba(251, 170, 23);;
+}
+
+#tate{
+    width: 60%;
+    height: auto;
 }
