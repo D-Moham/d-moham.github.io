@@ -35,10 +35,22 @@ nav {
     color: whitesmoke;
     border-style: solid;
     border-radius: 1cap;
-    border-color: rgba(251, 170, 23);;
+    border-color: rgba(251, 170, 23);
 }
 
 #tate{
-    width: 60%;
-    height: auto;
+    height: 450px;
+    width: auto;
+    border: 5px;
+    border-style: solid;
+    border-color: rgba(251, 170, 23);
+}
+
+#food{
+    height: 150px;
+    width: auto;
+    border: 10px;
+    border-color: antiquewhite;
+    border-style: solid;
+
 }
