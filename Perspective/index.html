@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+
+<head>
+    <title>A Perspective</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="stylesheet" href="https://use.typekit.net/aqj2nlw.css">
+    <script src="https://kit.fontawesome.com/d22f43975d.js" crossorigin="anonymous"></script>
+</head>
+
+<html>
+
+<body>
+    <nav>
+        <ul class="sidebar">
+            <li onclick=hideSidebar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="26px"
+                        viewBox="0 -960 960 960" width="26px" fill="#00000">
+                        <path
+                            d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z" />
+                    </svg></a></li>
+            <li><a class="logo" href="index.html">A Perspective</a></li>
+            <li><a href="videos.html">Videos</a></li>
+            <li><a href="articles.html">Articles</a></li>
+            <li><a href="poetry.html">Poems</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <ul>
+            <li class="hideOnMobile"><a class="logo" href="index.html">A Perspective</a></li>
+            <li class="hideOnMobile"><a href="videos.html">Videos</a></li>
+            <li class="hideOnMobile"><a href="articles.html">Articles</a></li>
+            <li class="hideOnMobile"><a href="poetry.html">Poems</a></li>
+            <li class="hideOnMobile"><a href="about.html">About</a></li>
+            <li class="hideOnMobile"><a href="contact.html">Contact</a></li>
+            <li class="menu-button" onclick=showSidebar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg"
+                        height="26px" viewBox="0 -960 960 960" width="26px" fill="#000000">
+                        <path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z" />
+                    </svg></a></li>
+        </ul>
+    </nav>
+
+    <img src="image/Untitled-6.png" alt="">
+    <h2>"Let's talk about this from different angles"</h2>
+
+</body>
+
+<!-- Footer -->
+<footer id="footer">
+    <div class="socialIcons">
+        <a href="https://www.youtube.com/@a.p3rspective"><i class="fa-brands fa-youtube" style="color: black;"></i></a>
+        <a href="https://www.instagram.com/a.p3rspective"><i class="fa-brands fa-instagram" style="color: black;"></i></a>
+        <a href=""><i class="fa-solid fa-envelope" style="color: black;"></i></a>
+    </div>
+    <div>
+        <p class="copyright"> Copyright &copy;2025; Designed by B3 Productions</p>
+    </div>
+</footer>
+
+<script>
+    function showSidebar() {
+        const sidebar = document.querySelector('.sidebar')
+        sidebar.style.display = 'flex'
+    }
+    function hideSidebar() {
+        const sidebar = document.querySelector('.sidebar')
+        sidebar.style.display = 'none'
+    }
+</script>
+
+</html>
